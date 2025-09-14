@@ -53,18 +53,21 @@ function Projects() {
             <img src={bsitImg1} alt="BSIT Project 1" />
             <img src={bsitImg2} alt="BSIT Project 2" />
           </div>
-          <div className="content">
-            <h3>Careers at BSIT</h3>
-            <p>Full-stack job portal: apply, resume upload, tracking, admin module.</p>
-            <a
-              href="https://careers.bsitsoftware.com/"
-              target="_blank"
-              rel="noreferrer"
-              className="visit-btn"
-            >
-              Visit Project
-            </a>
-          </div>
+        <div className="content">
+  <h3>Rajaka Vandana Portfolio</h3>
+  <p>
+    My personal portfolio website built with React, showcasing projects, skills, and contact information.
+  </p>
+  <a
+    href="https://rajakavandana.github.io/rajaka-portfolio-fresh/"
+    target="_blank"
+    rel="noopener noreferrer"
+    className="visit-btn"
+  >
+    Visit Portfolio
+  </a>
+</div>
+
         </div>
 
         {/* Project 2 */}

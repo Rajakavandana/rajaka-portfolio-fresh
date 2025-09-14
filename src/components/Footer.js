@@ -14,13 +14,13 @@ function Footer() {
           <a href="#contact">Contact</a>
         </div>
         <div className="footer-socials">
-          <a href="mailto:anjaneyuluravi64@gmail.com" target="_blank" rel="noreferrer">
+          <a href="mailto:rvandana1.career@gmail.com" target="_blank" rel="noreferrer">
             <FaEnvelope />
           </a>
-          <a href="https://www.linkedin.com/in/anjaneyulu-ravi-058076220" target="_blank" rel="noreferrer">
+          <a href="https://www.linkedin.com/in/" target="_blank" rel="noreferrer">
             <FaLinkedin />
           </a>
-          <a href="https://github.com/Rama-anji" target="_blank" rel="noreferrer">
+          <a href="https://github.com/Rajakavandana" target="_blank" rel="noreferrer">
             <FaGithub />
           </a>
         </div>

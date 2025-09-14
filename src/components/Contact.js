@@ -9,6 +9,7 @@ function Contact() {
   const [errors, setErrors] = useState({});
   const [successMsg, setSuccessMsg] = useState("");
 
+  // Validation function
   const validate = () => {
     let tempErrors = {};
     const nameRegex = /^[A-Za-z ]{3,}$/;
@@ -36,20 +37,30 @@ function Contact() {
     return Object.keys(tempErrors).length === 0;
   };
 
+  // Send Email function
   const sendEmail = (e) => {
     e.preventDefault();
     if (!validate()) return;
 
+    // Log form data for debugging
+    console.log("Sending form data:", formData);
+
     emailjs.send(
-      "service_61dug2u",       // replace this
-      "template_lk7egqh",      // replace this
-      formData,
-      "yIB48Kocc4jW_SWb1"        // replace this
-    ).then(() => {
+      "service_q31xv4c",    // Your Service ID
+      "template_kizoztq",   // Your Template ID
+      {
+        name: formData.name,
+        email: formData.email,
+        message: formData.message,
+      },
+      "OvYomrk11rHptsLL4"  // Your Public Key
+    )
+    .then(() => {
       setSuccessMsg("Message sent successfully!");
       setFormData({ name: "", email: "", message: "" });
       setErrors({});
-    }).catch((error) => {
+    })
+    .catch((error) => {
       console.error("Failed to send:", error);
       setSuccessMsg("Failed to send. Try again later.");
     });
@@ -58,15 +69,27 @@ function Contact() {
   return (
     <section id="contact" className="contact-section">
       <h2>Contact Me</h2>
-      <p className="contact-sub">Open to freelance, collaboration or full-time roles.</p>
+      <p className="contact-sub">
+        Open to freelance, collaboration, or full-time roles.
+      </p>
       <div className="contact-layout">
+        {/* Contact Info */}
         <div className="contact-info">
           <p><FaEnvelope /> rvandana1.career@gmail.com</p>
           <p><FaPhone /> +91 8179507221</p>
-          <p><FaLinkedin /> <a href="https://www.linkedin.com/in/anjaneyulu-ravi-058076220" target="_blank" rel="noreferrer">linkedin.com/in/anjaneyulu-ravi</a></p>
-          <p><FaGithub /> <a href="https://github.com/Rama-anji" target="_blank" rel="noreferrer">github.com/Rama-anji</a></p>
+          <p><FaLinkedin /> 
+            <a href="https://www.linkedin.com/in/" target="_blank" rel="noopener noreferrer">
+              linkedin.com/in/
+            </a>
+          </p>
+          <p><FaGithub /> 
+            <a href="https://github.com/Rajakavandana" target="_blank" rel="noopener noreferrer">
+              github.com/Rajakavandana
+            </a>
+          </p>
         </div>
 
+        {/* Contact Form */}
         <form className="contact-form" onSubmit={sendEmail}>
           <input
             type="text"
@@ -88,8 +111,8 @@ function Contact() {
 
           <textarea
             rows="4"
-            placeholder="Message"
             name="message"
+            placeholder="Message"
             value={formData.message}
             onChange={(e) => setFormData({ ...formData, message: e.target.value })}
           />
