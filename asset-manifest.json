@@ -1,0 +1,22 @@
+{
+  "files": {
+    "main.css": "/rajaka-portfolio-fresh/static/css/main.204bad84.css",
+    "main.js": "/rajaka-portfolio-fresh/static/js/main.780a116d.js",
+    "static/js/453.acca0757.chunk.js": "/rajaka-portfolio-fresh/static/js/453.acca0757.chunk.js",
+    "static/media/rklegal1.png": "/rajaka-portfolio-fresh/static/media/rklegal1.9d5d798997059366979d.png",
+    "static/media/fmh1.png": "/rajaka-portfolio-fresh/static/media/fmh1.ccc55bd33d1c638d306e.png",
+    "static/media/fmh2.png": "/rajaka-portfolio-fresh/static/media/fmh2.37e174e56cdd663acc94.png",
+    "static/media/rklegal2.png": "/rajaka-portfolio-fresh/static/media/rklegal2.1b5eb8fdc7c35aa34123.png",
+    "static/media/port.png": "/rajaka-portfolio-fresh/static/media/port.50c9cd2a40789ad7c3e8.png",
+    "static/media/Rajaka-Vandana.pdf": "/rajaka-portfolio-fresh/static/media/Rajaka-Vandana.fee17b648f42bfbfdcce.pdf",
+    "static/media/vandana.jpeg": "/rajaka-portfolio-fresh/static/media/vandana.5ad2b8d0e35ab10768d2.jpeg",
+    "index.html": "/rajaka-portfolio-fresh/index.html",
+    "main.204bad84.css.map": "/rajaka-portfolio-fresh/static/css/main.204bad84.css.map",
+    "main.780a116d.js.map": "/rajaka-portfolio-fresh/static/js/main.780a116d.js.map",
+    "453.acca0757.chunk.js.map": "/rajaka-portfolio-fresh/static/js/453.acca0757.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.204bad84.css",
+    "static/js/main.780a116d.js"
+  ]
+}
